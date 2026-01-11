@@ -1,0 +1,15 @@
+# Swift / SPM
+.build/
+Packages/
+DerivedData/
+
+# Xcode
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcuserdata/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
